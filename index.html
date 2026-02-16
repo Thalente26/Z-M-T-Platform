@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Z.M.T | Premium Global Trade</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="video-bg">
+        <video autoplay muted loop playsinline id="hero-video">
+            <source src="truck.mp4" type="video/mp4">
+        </video>
+        <div class="overlay"></div>
+    </div>
+
+    <nav class="mobile-nav">
+        <div class="logo">Z.M.T</div>
+        <div class="menu-toggle" id="menu-toggle">
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </nav>
+
+    <div class="full-menu" id="full-menu">
+        <ul class="menu-links">
+            <li><a href="#hero" class="m-link">Home</a></li>
+            <li><a href="#marketplace" class="m-link">The Exchange</a></li>
+            <li><a href="#compliance" class="m-link">Compliance</a></li>
+            <li><a href="#insights" class="m-link">Insights</a></li>
+            <li><a href="#signup" class="m-link gold">Vendor Access</a></li>
+        </ul>
+    </div>
+
+    <main>
+        <section id="hero" class="v-section transparent">
+            <div class="hero-text">
+                <span class="tagline">Z.M.T PROTOCOL ENABLED</span>
+                <h1>Global Scale <br><span class="gold-text italic">Local Power.</span></h1>
+                <p>High-end aggregation for the modern African exporter. Precision trade, amplified.</p>
+                <div class="hero-btns">
+                    <button class="m-btn-gold" onclick="scrollToSec('signup')">Start Vetting</button>
+                    <button class="m-btn-outline" onclick="scrollToSec('marketplace')">Explore Exchange</button>
+                </div>
+            </div>
+        </section>
+
+        <!--<section id="marketplace" class="v-section glass-section">
+            <h2 class="sec-title">The <span class="gold-text">Exchange</span></h2>
+            <p class="section-desc">Real-time asset movement and logistics tracking.</p>
+            <div class="mock-grid">
+                <div class="card">
+                    <div class="card-icon">🌱</div>
+                    <h3>Agri-Exports</h3>
+                    <p>Premium crop distribution.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🚢</div>
+                    <h3>Logistics</h3>
+                    <p>End-to-end supply chain.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🏭</div>
+                    <h3>B2B Mfg.</h3>
+                    <p>Industrial scaling tools.</p>
+                </div>
+            </div>
+        </section>-->
+
+        <section id="marketplace" class="v-section glass-section">
+    <h2 class="sec-title">The <span class="gold-text">Exchange</span></h2>
+    
+    <div class="platform-toggle">
+        <button id="btn-vendor" class="toggle-btn active" onclick="switchPlatform('vendor')">Vendor View</button>
+        
+        <button id="btn-buyer" class="toggle-btn" onclick="switchPlatform('buyer')">Buyer View</button>
+    </div>
+
+    <div id="exchange-content" class="exchange-container">
+        </div>
+
+    <p class="echo-status">Powered by Z.M.T Protocol • Real-time Sync</p>
+</section>
+
+        <section id="compliance" class="v-section">
+            <h2 class="sec-title">Regulatory <span class="gold-text">Compliance</span></h2>
+            <div class="compliance-box">
+                <div class="comp-item">
+                    <span>KYB Verified</span>
+                    <div class="status-dot"></div>
+                </div>
+                <div class="comp-item">
+                    <span>AML Shield</span>
+                    <div class="status-dot"></div>
+                </div>
+                <div class="comp-item">
+                    <span>PayPal Secured</span>
+                    <div class="status-dot"></div>
+                </div>
+                <p>All transactions processed via PayPal for enterprise-grade security and Echo-compliance.</p>
+            </div>
+        </section>
+
+        <section id="insights" class="v-section glass-section">
+            <h2 class="sec-title">Market <span class="gold-text">Insights</span></h2>
+            <div class="insight-card">
+                <span class="trend">UP +12.4%</span>
+                <h3>West African Cocoa</h3>
+                <p>Demand is surging in EU markets. Adjusting Echo parameters for optimal routing.</p>
+            </div>
+            <div class="insight-card">
+                <span class="trend">STABLE</span>
+                <h3>Logistics Index</h3>
+                <p>Freight costs stabilizing across the SADC region.</p>
+            </div>
+        </section>
+
+        <section id="signup" class="v-section">
+            <div class="form-container">
+                <h2 class="sec-title">Vendor Entry</h2>
+                <div class="form-tabs">
+                    <span class="active">Sign Up</span>
+                    <span>Sign In</span>
+                </div>
+                <form id="regForm">
+                    <div class="input-group">
+                        <label>Legal Business Name</label>
+                        <input type="text" placeholder="e.g. Oxis Global Ltd" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Corporate Email</label>
+                        <input type="email" placeholder="name@company.com" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Industry</label>
+                        <select>
+                            <option>Agriculture</option>
+                            <option>Manufacturing</option>
+                            <option>Services</option>
+                        </select>
+                    </div>
+                    <button type="button" class="m-btn-gold">Apply for Vetting</button>
+                    <p class="pay-note">Payments handled via <strong>PayPal</strong></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
